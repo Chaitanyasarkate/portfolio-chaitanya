@@ -1,0 +1,21 @@
+@import "tailwindcss";
+@config "../tailwind.config.ts";
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    color-scheme: dark;
+  }
+
+  body {
+    background-color: rgb(15 23 42);
+    color: rgb(148 163 184);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  ::selection {
+    background-color: rgb(94 234 212 / 0.2);
+    color: rgb(94 234 212);
+  }
+}
